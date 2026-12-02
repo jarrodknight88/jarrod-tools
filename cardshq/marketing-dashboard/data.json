@@ -1,55 +1,55 @@
 {
- "date": "2026-11-30",
- "generatedAt": "2026-12-01T02:52:16.220Z",
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T11:05:13.749Z",
  "quarter": "Q4 2026",
  "quarterStart": "2026-10-01",
  "scope": "Online Store + CardsHQ Headless API (locked ecom definition)",
  "isSample": false,
  "products": [],
  "tier4": {
-  "revenue": 3131065.11,
-  "unitsSold": 26122,
-  "orders": 7697
+  "revenue": 3086581.98,
+  "unitsSold": 25136,
+  "orders": 7529
  },
  "attribution": {
-  "onlineOrders": 7697,
-  "ordersWithUtm": 4595,
-  "utmCoverage": 59.7,
+  "onlineOrders": 7529,
+  "ordersWithUtm": 4513,
+  "utmCoverage": 59.9,
   "channels": [
    {
     "label": "Direct / unknown",
-    "orders": 2762,
-    "revenue": 1299146.27
+    "orders": 2690,
+    "revenue": 1280456.41
    },
    {
     "label": "google",
-    "orders": 874,
-    "revenue": 502195
+    "orders": 854,
+    "revenue": 505479.56
    },
    {
     "label": "google / Google Shopping",
-    "orders": 535,
-    "revenue": 223888.2
+    "orders": 498,
+    "revenue": 204918.09
    },
    {
     "label": "google / 24123778505",
-    "orders": 450,
-    "revenue": 154139.48
+    "orders": 462,
+    "revenue": 155462.76
    },
    {
     "label": "fb / National New Inventory Campaign",
-    "orders": 158,
-    "revenue": 73485.61
+    "orders": 155,
+    "revenue": 71487.54
    },
    {
     "label": "Google (referrer only)",
-    "orders": 168,
-    "revenue": 51130.83
+    "orders": 162,
+    "revenue": 49777.99
    },
    {
     "label": "google / 22593909256",
-    "orders": 142,
-    "revenue": 40907.01
+    "orders": 139,
+    "revenue": 40393.74
    },
    {
     "label": "CardsHQ / 646c4afcf2-EMAIL_CAMPAIGN_2026_10_30_05_13",
@@ -57,24 +57,24 @@
     "revenue": 29650.51
    },
    {
+    "label": "shop_app",
+    "orders": 51,
+    "revenue": 26843.5
+   },
+   {
     "label": "fb / Pokemon 30th Anniversary Sales Campaign",
+    "orders": 65,
+    "revenue": 25422.38
+   },
+   {
+    "label": "chatgpt.com",
     "orders": 73,
-    "revenue": 26415.44
+    "revenue": 24865.57
    },
    {
     "label": "fb / Pokemon Manual (boxes)",
     "orders": 215,
-    "revenue": 25757.65
-   },
-   {
-    "label": "chatgpt.com",
-    "orders": 71,
-    "revenue": 25212.45
-   },
-   {
-    "label": "shop_app",
-    "orders": 57,
-    "revenue": 25126.46
+    "revenue": 24811.57
    }
   ]
  }
