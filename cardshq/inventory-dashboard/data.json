@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-04T20:19:44.925Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T19:52:57.622Z",
   "scope": "Cards only - all channels (online + POS)",
   "isSample": false,
   "records": [
@@ -11,17 +11,17 @@
       "cond": "Graded",
       "onhand": 14,
       "val": {
-        "cost": 147,
-        "retail": 213
+        "cost": 152,
+        "retail": 220
       },
       "p": {
         "daily": {
           "in": 1,
-          "out": 3,
-          "inCost": 15,
-          "inRetail": 20,
-          "soldCost": 36,
-          "soldRevenue": 50
+          "out": 5,
+          "inCost": 5,
+          "inRetail": 10,
+          "soldCost": 50,
+          "soldRevenue": 63
         }
       }
     },
@@ -30,19 +30,19 @@
       "subject": "Other",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 40,
+      "onhand": 48,
       "val": {
-        "cost": 5857.51,
-        "retail": 7535
+        "cost": 7061.16,
+        "retail": 9000
       },
       "p": {
         "daily": {
           "in": 2,
-          "out": 1,
-          "inCost": 280,
-          "inRetail": 395,
-          "soldCost": 140,
-          "soldRevenue": 200
+          "out": 2,
+          "inCost": 253,
+          "inRetail": 335,
+          "soldCost": 965.99,
+          "soldRevenue": 355
         }
       }
     },
@@ -51,17 +51,17 @@
       "subject": "Other",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 11,
+      "onhand": 13,
       "val": {
-        "cost": 13316.87,
-        "retail": 17350
+        "cost": 16021.87,
+        "retail": 20600
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 3,
           "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
+          "inCost": 3325,
+          "inRetail": 4350,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -72,19 +72,19 @@
       "subject": "Other",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 34,
+      "onhand": 42,
       "val": {
-        "cost": 970.5,
-        "retail": 1225
+        "cost": 1146.52,
+        "retail": 1495
       },
       "p": {
         "daily": {
-          "in": 2,
+          "in": 6,
           "out": 5,
-          "inCost": 64,
-          "inRetail": 80,
-          "soldCost": 323.1,
-          "soldRevenue": 170
+          "inCost": 120,
+          "inRetail": 180,
+          "soldCost": 128.5,
+          "soldRevenue": 180
         }
       }
     },
@@ -93,19 +93,19 @@
       "subject": "Other",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 16,
+      "onhand": 25,
       "val": {
-        "cost": 3772.99,
-        "retail": 4680
+        "cost": 5998.49,
+        "retail": 7400
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 0,
-          "inCost": 175,
-          "inRetail": 250,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 2,
+          "out": 1,
+          "inCost": 575,
+          "inRetail": 730,
+          "soldCost": 192.5,
+          "soldRevenue": 275
         }
       }
     },
@@ -114,19 +114,19 @@
       "subject": "Other",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 109,
+      "onhand": 131,
       "val": {
-        "cost": 11135.43,
-        "retail": 10970
+        "cost": 12439.03,
+        "retail": 12875
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 5,
+          "out": 6,
+          "inCost": 305,
+          "inRetail": 410,
+          "soldCost": 477.5,
+          "soldRevenue": 506
         }
       }
     },
@@ -135,19 +135,19 @@
       "subject": "Other",
       "tier": "$500-1K",
       "cond": "Graded",
-      "onhand": 32,
+      "onhand": 31,
       "val": {
-        "cost": 16696.95,
-        "retail": 21975
+        "cost": 15960.96,
+        "retail": 21710
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 1,
           "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 1100,
-          "soldRevenue": 800
+          "inCost": 405,
+          "inRetail": 580,
+          "soldCost": 520,
+          "soldRevenue": 650
         }
       }
     },
@@ -156,19 +156,19 @@
       "subject": "Other",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 29,
+      "onhand": 28,
       "val": {
-        "cost": 243,
-        "retail": 310
+        "cost": 236,
+        "retail": 298
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 694,
+          "out": 699,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 1060
+          "soldCost": 7,
+          "soldRevenue": 1146
         }
       }
     },
@@ -303,19 +303,19 @@
       "subject": "Baseball",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 419,
+      "onhand": 421,
       "val": {
         "cost": 4178,
-        "retail": 5865
+        "retail": 5885
       },
       "p": {
         "daily": {
-          "in": 32,
+          "in": 3,
           "out": 2,
-          "inCost": 253.5,
-          "inRetail": 515,
-          "soldCost": 25,
-          "soldRevenue": 35
+          "inCost": 20,
+          "inRetail": 40,
+          "soldCost": 11,
+          "soldRevenue": 25
         }
       }
     },
@@ -324,19 +324,19 @@
       "subject": "Baseball",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 98,
+      "onhand": 104,
       "val": {
-        "cost": 15999.2,
-        "retail": 18650
+        "cost": 16852.15,
+        "retail": 19780
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 1,
-          "inCost": 210,
-          "inRetail": 420,
-          "soldCost": 120,
-          "soldRevenue": 150
+          "in": 3,
+          "out": 2,
+          "inCost": 465,
+          "inRetail": 660,
+          "soldCost": 335,
+          "soldRevenue": 435
         }
       }
     },
@@ -345,19 +345,19 @@
       "subject": "Baseball",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 31,
+      "onhand": 37,
       "val": {
-        "cost": 130135.3,
-        "retail": 122405
+        "cost": 139450.3,
+        "retail": 134685
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 2,
+          "out": 1,
+          "inCost": 4075,
+          "inRetail": 5300,
+          "soldCost": 910,
+          "soldRevenue": 1000
         }
       }
     },
@@ -366,19 +366,19 @@
       "subject": "Baseball",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 267,
+      "onhand": 262,
       "val": {
-        "cost": 4458.52,
-        "retail": 8030
+        "cost": 4351.18,
+        "retail": 7885
       },
       "p": {
         "daily": {
-          "in": 23,
-          "out": 3,
-          "inCost": 398.5,
-          "inRetail": 810,
-          "soldCost": 76,
-          "soldRevenue": 125
+          "in": 5,
+          "out": 9,
+          "inCost": 100,
+          "inRetail": 150,
+          "soldCost": 197.34,
+          "soldRevenue": 270
         }
       }
     },
@@ -387,19 +387,19 @@
       "subject": "Baseball",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 98,
+      "onhand": 99,
       "val": {
-        "cost": 29462.26,
-        "retail": 33670
+        "cost": 29679.8,
+        "retail": 34020
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 200,
-          "soldRevenue": 255
+          "in": 1,
+          "out": 4,
+          "inCost": 280,
+          "inRetail": 400,
+          "soldCost": 1149,
+          "soldRevenue": 1525
         }
       }
     },
@@ -408,19 +408,19 @@
       "subject": "Baseball",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 268,
+      "onhand": 273,
       "val": {
-        "cost": 14335.77,
-        "retail": 23015
+        "cost": 14649.07,
+        "retail": 23495
       },
       "p": {
         "daily": {
           "in": 10,
-          "out": 3,
-          "inCost": 229.5,
-          "inRetail": 580,
-          "soldCost": 170,
-          "soldRevenue": 245
+          "out": 5,
+          "inCost": 545,
+          "inRetail": 770,
+          "soldCost": 295,
+          "soldRevenue": 385
         }
       }
     },
@@ -429,19 +429,19 @@
       "subject": "Baseball",
       "tier": "$500-1K",
       "cond": "Graded",
-      "onhand": 69,
+      "onhand": 73,
       "val": {
-        "cost": 41605.42,
-        "retail": 47190
+        "cost": 43240.42,
+        "retail": 50135
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 2,
+          "out": 2,
+          "inCost": 735,
+          "inRetail": 1020,
+          "soldCost": 1195,
+          "soldRevenue": 1400
         }
       }
     },
@@ -450,19 +450,19 @@
       "subject": "Baseball",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 1594,
+      "onhand": 1565,
       "val": {
-        "cost": 18141.6,
-        "retail": 22086
+        "cost": 17668.9,
+        "retail": 21621
       },
       "p": {
         "daily": {
-          "in": 4,
-          "out": 7,
-          "inCost": 45,
-          "inRetail": 70,
-          "soldCost": 92,
-          "soldRevenue": 90
+          "in": 9,
+          "out": 39,
+          "inCost": 95,
+          "inRetail": 150,
+          "soldCost": 651.65,
+          "soldRevenue": 595
         }
       }
     },
@@ -471,19 +471,19 @@
       "subject": "Baseball",
       "tier": "$150-250",
       "cond": "Raw",
-      "onhand": 184,
+      "onhand": 182,
       "val": {
-        "cost": 32635.09,
-        "retail": 34430
+        "cost": 32225.09,
+        "retail": 34110
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 3,
-          "inCost": 120,
-          "inRetail": 160,
-          "soldCost": 486.99,
-          "soldRevenue": 590
+          "in": 0,
+          "out": 2,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 410,
+          "soldRevenue": 305
         }
       }
     },
@@ -513,19 +513,19 @@
       "subject": "Baseball",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 719,
+      "onhand": 702,
       "val": {
-        "cost": 19445.73,
-        "retail": 22588
+        "cost": 18634.35,
+        "retail": 22018
       },
       "p": {
         "daily": {
-          "in": 5,
-          "out": 5,
-          "inCost": 117,
-          "inRetail": 165,
-          "soldCost": 133,
-          "soldRevenue": 185
+          "in": 13,
+          "out": 20,
+          "inCost": 310,
+          "inRetail": 450,
+          "soldCost": 1009,
+          "soldRevenue": 650
         }
       }
     },
@@ -536,17 +536,17 @@
       "cond": "Raw",
       "onhand": 131,
       "val": {
-        "cost": 39425.99,
-        "retail": 43170
+        "cost": 39375.99,
+        "retail": 43120
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 2,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 500,
-          "soldRevenue": 400
+          "soldCost": 687.41,
+          "soldRevenue": 665
         }
       }
     },
@@ -555,19 +555,19 @@
       "subject": "Baseball",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 579,
+      "onhand": 570,
       "val": {
-        "cost": 45348.13,
-        "retail": 47515
+        "cost": 44830.26,
+        "retail": 47010
       },
       "p": {
         "daily": {
-          "in": 4,
-          "out": 2,
-          "inCost": 275,
-          "inRetail": 370,
-          "soldCost": 150,
-          "soldRevenue": 200
+          "in": 9,
+          "out": 8,
+          "inCost": 490,
+          "inRetail": 730,
+          "soldCost": 407.5,
+          "soldRevenue": 510
         }
       }
     },
@@ -584,11 +584,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 350,
-          "soldRevenue": 500
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -597,19 +597,19 @@
       "subject": "Basketball",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 15,
+      "onhand": 13,
       "val": {
-        "cost": 107,
-        "retail": 170
+        "cost": 99,
+        "retail": 155
       },
       "p": {
         "daily": {
-          "in": 37,
-          "out": 8,
-          "inCost": 318.5,
-          "inRetail": 617,
-          "soldCost": 61,
-          "soldRevenue": 110
+          "in": 4,
+          "out": 6,
+          "inCost": 55,
+          "inRetail": 75,
+          "soldCost": 63,
+          "soldRevenue": 92
         }
       }
     },
@@ -618,19 +618,19 @@
       "subject": "Basketball",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 98,
+      "onhand": 104,
       "val": {
-        "cost": 15129.49,
-        "retail": 19175
+        "cost": 15926.99,
+        "retail": 20105
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 3,
-          "inCost": 185,
-          "inRetail": 370,
-          "soldCost": 386,
-          "soldRevenue": 530
+          "in": 12,
+          "out": 2,
+          "inCost": 1539,
+          "inRetail": 2095,
+          "soldCost": 267.5,
+          "soldRevenue": 375
         }
       }
     },
@@ -639,17 +639,17 @@
       "subject": "Basketball",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 105,
+      "onhand": 111,
       "val": {
-        "cost": 287576.74,
-        "retail": 337995
+        "cost": 302961.74,
+        "retail": 357645
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 1,
           "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
+          "inCost": 2283.99,
+          "inRetail": 14000,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -660,19 +660,19 @@
       "subject": "Basketball",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 34,
+      "onhand": 32,
       "val": {
-        "cost": 922.25,
-        "retail": 1235
+        "cost": 852.5,
+        "retail": 1175
       },
       "p": {
         "daily": {
-          "in": 26,
-          "out": 10,
-          "inCost": 432,
-          "inRetail": 900,
-          "soldCost": 246,
-          "soldRevenue": 350
+          "in": 11,
+          "out": 11,
+          "inCost": 277.5,
+          "inRetail": 400,
+          "soldCost": 311.75,
+          "soldRevenue": 395
         }
       }
     },
@@ -681,19 +681,19 @@
       "subject": "Basketball",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 88,
+      "onhand": 93,
       "val": {
-        "cost": 24056.15,
-        "retail": 30195
+        "cost": 25645.9,
+        "retail": 32135
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 9,
           "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 550,
-          "soldRevenue": 650
+          "inCost": 2256,
+          "inRetail": 2990,
+          "soldCost": 495.25,
+          "soldRevenue": 605
         }
       }
     },
@@ -702,19 +702,19 @@
       "subject": "Basketball",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 169,
+      "onhand": 183,
       "val": {
-        "cost": 12013,
-        "retail": 15252
+        "cost": 12852,
+        "retail": 16447
       },
       "p": {
         "daily": {
-          "in": 17,
-          "out": 6,
-          "inCost": 473,
-          "inRetail": 1130,
-          "soldCost": 370,
-          "soldRevenue": 475
+          "in": 41,
+          "out": 9,
+          "inCost": 2648.5,
+          "inRetail": 3605,
+          "soldCost": 496,
+          "soldRevenue": 675
         }
       }
     },
@@ -723,19 +723,19 @@
       "subject": "Basketball",
       "tier": "$500-1K",
       "cond": "Graded",
-      "onhand": 81,
+      "onhand": 90,
       "val": {
-        "cost": 44833.5,
-        "retail": 55905
+        "cost": 50443.5,
+        "retail": 63100
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 7,
+          "out": 2,
+          "inCost": 3930,
+          "inRetail": 5135,
+          "soldCost": 1040,
+          "soldRevenue": 1250
         }
       }
     },
@@ -744,19 +744,19 @@
       "subject": "Basketball",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 1344,
+      "onhand": 1342,
       "val": {
-        "cost": 10580.31,
-        "retail": 18322
+        "cost": 10547.31,
+        "retail": 18312
       },
       "p": {
         "daily": {
-          "in": 9,
-          "out": 19,
-          "inCost": 70,
-          "inRetail": 120,
-          "soldCost": 222.59,
-          "soldRevenue": 265
+          "in": 28,
+          "out": 8,
+          "inCost": 267.5,
+          "inRetail": 425,
+          "soldCost": 78,
+          "soldRevenue": 130
         }
       }
     },
@@ -765,19 +765,19 @@
       "subject": "Basketball",
       "tier": "$150-250",
       "cond": "Raw",
-      "onhand": 193,
+      "onhand": 181,
       "val": {
-        "cost": 30675.78,
-        "retail": 36110
+        "cost": 29048.78,
+        "retail": 34100
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 220,
-          "soldRevenue": 215
+          "in": 3,
+          "out": 12,
+          "inCost": 485,
+          "inRetail": 615,
+          "soldCost": 1640,
+          "soldRevenue": 2035
         }
       }
     },
@@ -788,17 +788,17 @@
       "cond": "Raw",
       "onhand": 53,
       "val": {
-        "cost": 113112.65,
-        "retail": 125425
+        "cost": 112912.65,
+        "retail": 125225
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 1500,
-          "soldRevenue": 1300
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -807,19 +807,19 @@
       "subject": "Basketball",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 631,
+      "onhand": 597,
       "val": {
-        "cost": 15240.29,
-        "retail": 21295
+        "cost": 14405.29,
+        "retail": 19975
       },
       "p": {
         "daily": {
-          "in": 4,
-          "out": 4,
-          "inCost": 95,
-          "inRetail": 135,
-          "soldCost": 120,
-          "soldRevenue": 135
+          "in": 15,
+          "out": 34,
+          "inCost": 380,
+          "inRetail": 520,
+          "soldCost": 925,
+          "soldRevenue": 1275
         }
       }
     },
@@ -828,19 +828,19 @@
       "subject": "Basketball",
       "tier": "$250-500",
       "cond": "Raw",
-      "onhand": 117,
+      "onhand": 120,
       "val": {
-        "cost": 33614.81,
-        "retail": 40500
+        "cost": 34379.81,
+        "retail": 41555
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 480,
-          "soldRevenue": 725
+          "in": 1,
+          "out": 1,
+          "inCost": 195,
+          "inRetail": 280,
+          "soldCost": 190,
+          "soldRevenue": 275
         }
       }
     },
@@ -849,19 +849,19 @@
       "subject": "Basketball",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 747,
+      "onhand": 689,
       "val": {
-        "cost": 50974.68,
-        "retail": 60890
+        "cost": 47442.68,
+        "retail": 56080
       },
       "p": {
         "daily": {
-          "in": 3,
-          "out": 5,
-          "inCost": 150,
-          "inRetail": 225,
-          "soldCost": 395,
-          "soldRevenue": 505
+          "in": 13,
+          "out": 48,
+          "inCost": 850,
+          "inRetail": 1115,
+          "soldCost": 3007,
+          "soldRevenue": 3850
         }
       }
     },
@@ -877,12 +877,12 @@
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 625,
-          "soldRevenue": 700
+          "in": 1,
+          "out": 0,
+          "inCost": 435,
+          "inRetail": 550,
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -952,12 +952,33 @@
     {
       "category": "Sports",
       "subject": "F1",
-      "tier": "$250-500",
+      "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 2,
+      "onhand": 1,
       "val": {
-        "cost": 785,
-        "retail": 650
+        "cost": 165,
+        "retail": 225
+      },
+      "p": {
+        "daily": {
+          "in": 1,
+          "out": 1,
+          "inCost": 120,
+          "inRetail": 170,
+          "soldCost": 120,
+          "soldRevenue": 170
+        }
+      }
+    },
+    {
+      "category": "Sports",
+      "subject": "F1",
+      "tier": "$1K+",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 1100,
+        "retail": 1400
       },
       "p": {
         "daily": {
@@ -973,21 +994,63 @@
     {
       "category": "Sports",
       "subject": "F1",
+      "tier": "$250-500",
+      "cond": "Graded",
+      "onhand": 3,
+      "val": {
+        "cost": 1140,
+        "retail": 1080
+      },
+      "p": {
+        "daily": {
+          "in": 2,
+          "out": 1,
+          "inCost": 605,
+          "inRetail": 830,
+          "soldCost": 245,
+          "soldRevenue": 350
+        }
+      }
+    },
+    {
+      "category": "Sports",
+      "subject": "F1",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 2,
+      "onhand": 5,
       "val": {
-        "cost": 130,
-        "retail": 170
+        "cost": 385,
+        "retail": 480
+      },
+      "p": {
+        "daily": {
+          "in": 2,
+          "out": 1,
+          "inCost": 145,
+          "inRetail": 200,
+          "soldCost": 55,
+          "soldRevenue": 80
+        }
+      }
+    },
+    {
+      "category": "Sports",
+      "subject": "F1",
+      "tier": "$500-1K",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 500,
+        "retail": 625
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 825,
+          "soldRevenue": 825
         }
       }
     },
@@ -1046,11 +1109,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 22,
+          "soldRevenue": 30
         }
       }
     },
@@ -1059,10 +1122,10 @@
       "subject": "F1",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 3,
+      "onhand": 4,
       "val": {
-        "cost": 220,
-        "retail": 280
+        "cost": 260,
+        "retail": 330
       },
       "p": {
         "daily": {
@@ -1080,19 +1143,19 @@
       "subject": "Football",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 7,
+      "onhand": 6,
       "val": {
-        "cost": 80,
-        "retail": 130
+        "cost": 55,
+        "retail": 95
       },
       "p": {
         "daily": {
-          "in": 22,
-          "out": 0,
-          "inCost": 167.5,
-          "inRetail": 335,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 6,
+          "out": 3,
+          "inCost": 60,
+          "inRetail": 100,
+          "soldCost": 40,
+          "soldRevenue": 55
         }
       }
     },
@@ -1101,19 +1164,19 @@
       "subject": "Football",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 43,
+      "onhand": 45,
       "val": {
-        "cost": 6644.25,
-        "retail": 8465
+        "cost": 6809.25,
+        "retail": 8795
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 2,
           "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 240,
-          "soldRevenue": 320
+          "inCost": 275,
+          "inRetail": 360,
+          "soldCost": 335,
+          "soldRevenue": 410
         }
       }
     },
@@ -1122,19 +1185,19 @@
       "subject": "Football",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 52,
+      "onhand": 57,
       "val": {
-        "cost": 129885.28,
-        "retail": 145970
+        "cost": 136920.28,
+        "retail": 155120
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 3944,
-          "soldRevenue": 5425
+          "in": 1,
+          "out": 0,
+          "inCost": 1610,
+          "inRetail": 2000,
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -1143,19 +1206,19 @@
       "subject": "Football",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 22,
+      "onhand": 28,
       "val": {
-        "cost": 510.5,
-        "retail": 745
+        "cost": 679,
+        "retail": 980
       },
       "p": {
         "daily": {
-          "in": 13,
-          "out": 3,
-          "inCost": 225,
-          "inRetail": 450,
-          "soldCost": 80,
-          "soldRevenue": 112
+          "in": 12,
+          "out": 0,
+          "inCost": 325,
+          "inRetail": 420,
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -1164,19 +1227,19 @@
       "subject": "Football",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 75,
+      "onhand": 78,
       "val": {
-        "cost": 20489,
-        "retail": 25090
+        "cost": 21294,
+        "retail": 26195
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 280,
-          "soldRevenue": 360
+          "in": 5,
+          "out": 2,
+          "inCost": 1415,
+          "inRetail": 1850,
+          "soldCost": 515,
+          "soldRevenue": 680
         }
       }
     },
@@ -1185,19 +1248,19 @@
       "subject": "Football",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 93,
+      "onhand": 94,
       "val": {
-        "cost": 6589.96,
-        "retail": 7872
+        "cost": 6867.96,
+        "retail": 8217
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 0,
-          "inCost": 57.5,
-          "inRetail": 115,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 19,
+          "out": 7,
+          "inCost": 1169,
+          "inRetail": 1570,
+          "soldCost": 370,
+          "soldRevenue": 505
         }
       }
     },
@@ -1208,17 +1271,17 @@
       "cond": "Graded",
       "onhand": 48,
       "val": {
-        "cost": 26982.69,
-        "retail": 32785
+        "cost": 26537.69,
+        "retail": 32370
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 1170,
-          "soldRevenue": 1425
+          "in": 6,
+          "out": 4,
+          "inCost": 3135,
+          "inRetail": 4170,
+          "soldCost": 2210,
+          "soldRevenue": 2955
         }
       }
     },
@@ -1227,19 +1290,19 @@
       "subject": "Football",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 1428,
+      "onhand": 1473,
       "val": {
-        "cost": 12488,
-        "retail": 18323
+        "cost": 12919.5,
+        "retail": 19030
       },
       "p": {
         "daily": {
-          "in": 30,
-          "out": 17,
-          "inCost": 233,
-          "inRetail": 400,
-          "soldCost": 186.5,
-          "soldRevenue": 245
+          "in": 31,
+          "out": 29,
+          "inCost": 300,
+          "inRetail": 480,
+          "soldCost": 350,
+          "soldRevenue": 408
         }
       }
     },
@@ -1248,19 +1311,19 @@
       "subject": "Football",
       "tier": "$150-250",
       "cond": "Raw",
-      "onhand": 179,
+      "onhand": 183,
       "val": {
-        "cost": 27466.72,
-        "retail": 33585
+        "cost": 28137.72,
+        "retail": 34440
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 18,
-          "inCost": 140,
-          "inRetail": 200,
-          "soldCost": 2858.5,
-          "soldRevenue": 3335
+          "in": 5,
+          "out": 2,
+          "inCost": 670,
+          "inRetail": 900,
+          "soldCost": 420,
+          "soldRevenue": 350
         }
       }
     },
@@ -1269,10 +1332,10 @@
       "subject": "Football",
       "tier": "$1K+",
       "cond": "Raw",
-      "onhand": 36,
+      "onhand": 35,
       "val": {
-        "cost": 67337,
-        "retail": 72050
+        "cost": 64252,
+        "retail": 69350
       },
       "p": {
         "daily": {
@@ -1280,8 +1343,8 @@
           "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 708,
-          "soldRevenue": 1000
+          "soldCost": 2080,
+          "soldRevenue": 2600
         }
       }
     },
@@ -1290,19 +1353,19 @@
       "subject": "Football",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 540,
+      "onhand": 521,
       "val": {
-        "cost": 14216.42,
-        "retail": 17960
+        "cost": 13685.92,
+        "retail": 17245
       },
       "p": {
         "daily": {
-          "in": 14,
+          "in": 34,
           "out": 26,
-          "inCost": 340,
-          "inRetail": 470,
-          "soldCost": 717,
-          "soldRevenue": 870
+          "inCost": 750,
+          "inRetail": 1110,
+          "soldCost": 735,
+          "soldRevenue": 825
         }
       }
     },
@@ -1311,19 +1374,19 @@
       "subject": "Football",
       "tier": "$250-500",
       "cond": "Raw",
-      "onhand": 157,
+      "onhand": 158,
       "val": {
-        "cost": 44488.5,
-        "retail": 51820
+        "cost": 44480.5,
+        "retail": 51955
       },
       "p": {
         "daily": {
           "in": 3,
-          "out": 8,
-          "inCost": 665,
-          "inRetail": 940,
-          "soldCost": 2115,
-          "soldRevenue": 2710
+          "out": 2,
+          "inCost": 650,
+          "inRetail": 840,
+          "soldCost": 535,
+          "soldRevenue": 615
         }
       }
     },
@@ -1332,19 +1395,19 @@
       "subject": "Football",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 648,
+      "onhand": 637,
       "val": {
-        "cost": 44372.35,
-        "retail": 52625
+        "cost": 43230.85,
+        "retail": 51475
       },
       "p": {
         "daily": {
-          "in": 11,
-          "out": 37,
-          "inCost": 645,
-          "inRetail": 900,
-          "soldCost": 2711,
-          "soldRevenue": 3125
+          "in": 33,
+          "out": 25,
+          "inCost": 2040,
+          "inRetail": 2785,
+          "soldCost": 2097,
+          "soldRevenue": 2135
         }
       }
     },
@@ -1355,38 +1418,17 @@
       "cond": "Raw",
       "onhand": 61,
       "val": {
-        "cost": 32604.75,
+        "cost": 32603.75,
         "retail": 40480
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 2,
-          "inCost": 900,
-          "inRetail": 1320,
-          "soldCost": 835,
-          "soldRevenue": 1110
-        }
-      }
-    },
-    {
-      "category": "Sports",
-      "subject": "Golf",
-      "tier": "<$25",
-      "cond": "Graded",
-      "onhand": 0,
-      "val": {
-        "cost": 0,
-        "retail": 0
-      },
-      "p": {
-        "daily": {
-          "in": 1,
-          "out": 0,
-          "inCost": 10,
-          "inRetail": 20,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 0,
+          "out": 1,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 440,
+          "soldRevenue": 525
         }
       }
     },
@@ -1437,10 +1479,10 @@
       "subject": "Golf",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 3,
+      "onhand": 2,
       "val": {
-        "cost": 820,
-        "retail": 1080
+        "cost": 620,
+        "retail": 800
       },
       "p": {
         "daily": {
@@ -1458,17 +1500,17 @@
       "subject": "Golf",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 2,
+      "onhand": 3,
       "val": {
-        "cost": 95,
-        "retail": 125
+        "cost": 155,
+        "retail": 210
       },
       "p": {
         "daily": {
-          "in": 1,
+          "in": 0,
           "out": 0,
-          "inCost": 1,
-          "inRetail": 50,
+          "inCost": 0,
+          "inRetail": 0,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -1584,10 +1626,10 @@
       "subject": "Golf",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 6,
+      "onhand": 7,
       "val": {
-        "cost": 643,
-        "retail": 620
+        "cost": 698,
+        "retail": 700
       },
       "p": {
         "daily": {
@@ -1626,19 +1668,19 @@
       "subject": "Hockey",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 3,
+      "onhand": 2,
       "val": {
-        "cost": 32.5,
-        "retail": 45
+        "cost": 22,
+        "retail": 30
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 10.5,
+          "soldRevenue": 15
         }
       }
     },
@@ -1655,11 +1697,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 140,
-          "soldRevenue": 200
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -1668,10 +1710,10 @@
       "subject": "Hockey",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 13,
+      "onhand": 14,
       "val": {
-        "cost": 16250,
-        "retail": 21750
+        "cost": 17210,
+        "retail": 22950
       },
       "p": {
         "daily": {
@@ -1689,19 +1731,19 @@
       "subject": "Hockey",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 10,
+      "onhand": 8,
       "val": {
-        "cost": 240.5,
-        "retail": 325
+        "cost": 191,
+        "retail": 255
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 2,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 49.5,
+          "soldRevenue": 70
         }
       }
     },
@@ -1731,19 +1773,19 @@
       "subject": "Hockey",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 18,
+      "onhand": 17,
       "val": {
-        "cost": 1198.5,
-        "retail": 1515
+        "cost": 1163.5,
+        "retail": 1465
       },
       "p": {
         "daily": {
-          "in": 3,
+          "in": 1,
           "out": 1,
-          "inCost": 188,
-          "inRetail": 235,
-          "soldCost": 84,
-          "soldRevenue": 120
+          "inCost": 100,
+          "inRetail": 145,
+          "soldCost": 35,
+          "soldRevenue": 50
         }
       }
     },
@@ -1773,19 +1815,19 @@
       "subject": "Hockey",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 108,
+      "onhand": 104,
       "val": {
-        "cost": 1188.91,
-        "retail": 1284
+        "cost": 1141.91,
+        "retail": 1239
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 2,
+          "out": 3,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 35,
-          "soldRevenue": 40
+          "soldCost": 26,
+          "soldRevenue": 35
         }
       }
     },
@@ -1844,11 +1886,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 3,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 127.85,
-          "soldRevenue": 90
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -1878,19 +1920,19 @@
       "subject": "Hockey",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 34,
+      "onhand": 32,
       "val": {
-        "cost": 2900.61,
-        "retail": 2940
+        "cost": 2794.61,
+        "retail": 2800
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 2,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 137,
-          "soldRevenue": 170
+          "soldCost": 50,
+          "soldRevenue": 70
         }
       }
     },
@@ -2075,11 +2117,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 1,
+          "soldRevenue": 35
         }
       }
     },
@@ -2130,10 +2172,10 @@
       "subject": "Soccer",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 2,
+      "onhand": 4,
       "val": {
-        "cost": 400,
-        "retail": 440
+        "cost": 780,
+        "retail": 900
       },
       "p": {
         "daily": {
@@ -2151,10 +2193,10 @@
       "subject": "Soccer",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 4,
+      "onhand": 5,
       "val": {
-        "cost": 8795,
-        "retail": 10550
+        "cost": 10295,
+        "retail": 12350
       },
       "p": {
         "daily": {
@@ -2214,10 +2256,10 @@
       "subject": "Soccer",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 2,
+      "onhand": 6,
       "val": {
-        "cost": 158,
-        "retail": 220
+        "cost": 393,
+        "retail": 510
       },
       "p": {
         "daily": {
@@ -2256,19 +2298,19 @@
       "subject": "Soccer",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 63,
+      "onhand": 60,
       "val": {
-        "cost": 741.03,
-        "retail": 826
+        "cost": 691.03,
+        "retail": 781
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 3,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 5,
-          "soldRevenue": 5
+          "soldCost": 50,
+          "soldRevenue": 45
         }
       }
     },
@@ -2319,10 +2361,10 @@
       "subject": "Soccer",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 36,
+      "onhand": 31,
       "val": {
-        "cost": 1410.81,
-        "retail": 1180
+        "cost": 1186.77,
+        "retail": 1015
       },
       "p": {
         "daily": {
@@ -2330,8 +2372,8 @@
           "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 25,
-          "soldRevenue": 30
+          "soldCost": 45,
+          "soldRevenue": 25
         }
       }
     },
@@ -2361,19 +2403,19 @@
       "subject": "Soccer",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 46,
+      "onhand": 45,
       "val": {
-        "cost": 4715.69,
-        "retail": 4065
+        "cost": 4605.81,
+        "retail": 3985
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 109.88,
+          "soldRevenue": 80
         }
       }
     },
@@ -2401,27 +2443,6 @@
     {
       "category": "Sports",
       "subject": "Tennis",
-      "tier": "<$25",
-      "cond": "Graded",
-      "onhand": 0,
-      "val": {
-        "cost": 0,
-        "retail": 0
-      },
-      "p": {
-        "daily": {
-          "in": 4,
-          "out": 0,
-          "inCost": 32.5,
-          "inRetail": 65,
-          "soldCost": 0,
-          "soldRevenue": 0
-        }
-      }
-    },
-    {
-      "category": "Sports",
-      "subject": "Tennis",
       "tier": "$25-50",
       "cond": "Graded",
       "onhand": 1,
@@ -2431,10 +2452,10 @@
       },
       "p": {
         "daily": {
-          "in": 10,
+          "in": 0,
           "out": 0,
-          "inCost": 187.5,
-          "inRetail": 375,
+          "inCost": 0,
+          "inRetail": 0,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -2527,6 +2548,27 @@
     {
       "category": "Sports",
       "subject": "UFC",
+      "tier": "$150-250",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 190,
+        "retail": 245
+      },
+      "p": {
+        "daily": {
+          "in": 0,
+          "out": 0,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
+        }
+      }
+    },
+    {
+      "category": "Sports",
+      "subject": "UFC",
       "tier": "$50-150",
       "cond": "Graded",
       "onhand": 4,
@@ -2571,10 +2613,10 @@
       "subject": "UFC",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 13,
+      "onhand": 14,
       "val": {
-        "cost": 131.52,
-        "retail": 101
+        "cost": 141.52,
+        "retail": 121
       },
       "p": {
         "daily": {
@@ -2722,27 +2764,6 @@
       "val": {
         "cost": 1360,
         "retail": 1450
-      },
-      "p": {
-        "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
-        }
-      }
-    },
-    {
-      "category": "Sports",
-      "subject": "Wrestling",
-      "tier": "$25-50",
-      "cond": "Graded",
-      "onhand": 1,
-      "val": {
-        "cost": 30,
-        "retail": 40
       },
       "p": {
         "daily": {
@@ -3075,10 +3096,10 @@
       "subject": "Disney Lorcana",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 15,
+      "onhand": 13,
       "val": {
-        "cost": 96.4,
-        "retail": 140
+        "cost": 74,
+        "retail": 110
       },
       "p": {
         "daily": {
@@ -3285,19 +3306,19 @@
       "subject": "Disney Topps",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 3,
+      "onhand": 4,
       "val": {
-        "cost": 7,
-        "retail": 40
+        "cost": 12,
+        "retail": 50
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 0,
-          "inCost": 5,
-          "inRetail": 10,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 0,
+          "out": 2,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 19,
+          "soldRevenue": 35
         }
       }
     },
@@ -3355,12 +3376,12 @@
       },
       "p": {
         "daily": {
-          "in": 3,
-          "out": 0,
-          "inCost": 60,
-          "inRetail": 90,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 0,
+          "out": 1,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 20,
+          "soldRevenue": 30
         }
       }
     },
@@ -3397,12 +3418,12 @@
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 0,
-          "inCost": 100,
-          "inRetail": 130,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 0,
+          "out": 1,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 100,
+          "soldRevenue": 130
         }
       }
     },
@@ -3537,19 +3558,19 @@
       "subject": "Gundam",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 55,
+      "onhand": 54,
       "val": {
-        "cost": 635.1,
-        "retail": 678
+        "cost": 610.1,
+        "retail": 663
       },
       "p": {
         "daily": {
-          "in": 4,
-          "out": 0,
-          "inCost": 37.2,
-          "inRetail": 64,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 0,
+          "out": 1,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 13,
+          "soldRevenue": 15
         }
       }
     },
@@ -3579,19 +3600,19 @@
       "subject": "Gundam",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 22,
+      "onhand": 21,
       "val": {
-        "cost": 572.35,
-        "retail": 653
+        "cost": 512.35,
+        "retail": 613
       },
       "p": {
         "daily": {
-          "in": 2,
+          "in": 0,
           "out": 1,
-          "inCost": 30,
-          "inRetail": 50,
-          "soldCost": 25.9,
-          "soldRevenue": 30
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 15,
+          "soldRevenue": 25
         }
       }
     },
@@ -3621,10 +3642,10 @@
       "subject": "Gundam",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 15,
+      "onhand": 14,
       "val": {
-        "cost": 1042.4,
-        "retail": 1165
+        "cost": 929.9,
+        "retail": 1040
       },
       "p": {
         "daily": {
@@ -3663,19 +3684,19 @@
       "subject": "Magic the Gathering",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 2325,
+      "onhand": 2292,
       "val": {
-        "cost": 19642.51,
-        "retail": 28610.5
+        "cost": 19348.51,
+        "retail": 28157.5
       },
       "p": {
         "daily": {
-          "in": 59,
-          "out": 20,
-          "inCost": 436.8,
-          "inRetail": 728,
-          "soldCost": 180.1,
-          "soldRevenue": 293
+          "in": 6,
+          "out": 34,
+          "inCost": 55,
+          "inRetail": 82,
+          "soldCost": 292.7,
+          "soldRevenue": 461
         }
       }
     },
@@ -3684,19 +3705,19 @@
       "subject": "Magic the Gathering",
       "tier": "$150-250",
       "cond": "Raw",
-      "onhand": 74,
+      "onhand": 73,
       "val": {
-        "cost": 9072.05,
-        "retail": 13327
+        "cost": 8964.05,
+        "retail": 13157
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 1,
-          "inCost": 105,
-          "inRetail": 175,
-          "soldCost": 105,
-          "soldRevenue": 150
+          "in": 0,
+          "out": 0,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -3726,19 +3747,19 @@
       "subject": "Magic the Gathering",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 790,
+      "onhand": 779,
       "val": {
-        "cost": 17714.44,
-        "retail": 25906
+        "cost": 17495.34,
+        "retail": 25528
       },
       "p": {
         "daily": {
-          "in": 14,
-          "out": 5,
-          "inCost": 264.6,
-          "inRetail": 445,
-          "soldCost": 101.8,
-          "soldRevenue": 155
+          "in": 1,
+          "out": 12,
+          "inCost": 18,
+          "inRetail": 25,
+          "soldCost": 256.5,
+          "soldRevenue": 436
         }
       }
     },
@@ -3754,10 +3775,10 @@
       },
       "p": {
         "daily": {
-          "in": 1,
+          "in": 0,
           "out": 0,
-          "inCost": 150,
-          "inRetail": 250,
+          "inCost": 0,
+          "inRetail": 0,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -3768,19 +3789,19 @@
       "subject": "Magic the Gathering",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 357,
+      "onhand": 356,
       "val": {
-        "cost": 18849.31,
-        "retail": 26921
+        "cost": 18848.31,
+        "retail": 26871
       },
       "p": {
         "daily": {
-          "in": 15,
-          "out": 6,
-          "inCost": 554.8,
-          "inRetail": 925,
-          "soldCost": 225,
-          "soldRevenue": 360
+          "in": 1,
+          "out": 3,
+          "inCost": 40,
+          "inRetail": 50,
+          "soldCost": 138.6,
+          "soldRevenue": 205
         }
       }
     },
@@ -3839,11 +3860,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 200,
+          "soldRevenue": 220
         }
       }
     },
@@ -3863,6 +3884,27 @@
           "out": 0,
           "inCost": 0,
           "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
+        }
+      }
+    },
+    {
+      "category": "TCG",
+      "subject": "Marvel",
+      "tier": "$250-500",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 300,
+        "retail": 360
+      },
+      "p": {
+        "daily": {
+          "in": 1,
+          "out": 0,
+          "inCost": 300,
+          "inRetail": 360,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -3902,11 +3944,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 4,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 38,
+          "soldRevenue": 54
         }
       }
     },
@@ -4049,11 +4091,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 3,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 30,
+          "soldRevenue": 30
         }
       }
     },
@@ -4133,11 +4175,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 110,
+          "soldRevenue": 145
         }
       }
     },
@@ -4146,19 +4188,19 @@
       "subject": "One Piece",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 5,
+      "onhand": 4,
       "val": {
-        "cost": 50,
-        "retail": 80
+        "cost": 42,
+        "retail": 70
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 8,
+          "soldRevenue": 10
         }
       }
     },
@@ -4167,10 +4209,10 @@
       "subject": "One Piece",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 7,
+      "onhand": 5,
       "val": {
-        "cost": 1373,
-        "retail": 1375
+        "cost": 1129,
+        "retail": 1025
       },
       "p": {
         "daily": {
@@ -4251,19 +4293,19 @@
       "subject": "One Piece",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 20,
+      "onhand": 19,
       "val": {
-        "cost": 2194,
-        "retail": 1940
+        "cost": 2025,
+        "retail": 1870
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 134.91,
-          "soldRevenue": 110
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -4293,19 +4335,19 @@
       "subject": "One Piece",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 491,
+      "onhand": 478,
       "val": {
-        "cost": 4695.59,
-        "retail": 5283
+        "cost": 4546.19,
+        "retail": 5067
       },
       "p": {
         "daily": {
-          "in": 5,
-          "out": 2,
-          "inCost": 45.6,
-          "inRetail": 88,
-          "soldCost": 37,
-          "soldRevenue": 22
+          "in": 0,
+          "out": 16,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 160.6,
+          "soldRevenue": 245
         }
       }
     },
@@ -4356,19 +4398,19 @@
       "subject": "One Piece",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 239,
+      "onhand": 227,
       "val": {
-        "cost": 7093.18,
-        "retail": 7760
+        "cost": 6773.88,
+        "retail": 7417
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 3,
-          "inCost": 33,
-          "inRetail": 55,
-          "soldCost": 117,
-          "soldRevenue": 95
+          "in": 0,
+          "out": 11,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 296.3,
+          "soldRevenue": 318
         }
       }
     },
@@ -4398,19 +4440,19 @@
       "subject": "One Piece",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 230,
+      "onhand": 228,
       "val": {
-        "cost": 17358.91,
-        "retail": 19053
+        "cost": 17252.91,
+        "retail": 18898
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 2,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 106,
+          "soldRevenue": 115
         }
       }
     },
@@ -4440,19 +4482,19 @@
       "subject": "Pokemon",
       "tier": "<$25",
       "cond": "Graded",
-      "onhand": 24,
+      "onhand": 19,
       "val": {
-        "cost": 302.5,
-        "retail": 406
+        "cost": 237.5,
+        "retail": 316
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 9,
+          "out": 5,
+          "inCost": 112,
+          "inRetail": 150,
+          "soldCost": 59,
+          "soldRevenue": 80
         }
       }
     },
@@ -4461,19 +4503,19 @@
       "subject": "Pokemon",
       "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 164,
+      "onhand": 162,
       "val": {
-        "cost": 27540.99,
-        "retail": 31805
+        "cost": 27092.99,
+        "retail": 31380
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 146,
-          "soldRevenue": 180
+          "in": 7,
+          "out": 6,
+          "inCost": 1027,
+          "inRetail": 1345,
+          "soldCost": 1097,
+          "soldRevenue": 1250
         }
       }
     },
@@ -4482,19 +4524,19 @@
       "subject": "Pokemon",
       "tier": "$1K+",
       "cond": "Graded",
-      "onhand": 67,
+      "onhand": 65,
       "val": {
-        "cost": 145074.65,
-        "retail": 174975
+        "cost": 142779.74,
+        "retail": 172325
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 1,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 1194.91,
+          "soldRevenue": 1400
         }
       }
     },
@@ -4503,19 +4545,19 @@
       "subject": "Pokemon",
       "tier": "$25-50",
       "cond": "Graded",
-      "onhand": 54,
+      "onhand": 45,
       "val": {
-        "cost": 1499.97,
-        "retail": 1870
+        "cost": 1278.97,
+        "retail": 1580
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 10,
+          "out": 8,
+          "inCost": 221,
+          "inRetail": 295,
+          "soldCost": 204,
+          "soldRevenue": 270
         }
       }
     },
@@ -4524,19 +4566,19 @@
       "subject": "Pokemon",
       "tier": "$250-500",
       "cond": "Graded",
-      "onhand": 186,
+      "onhand": 176,
       "val": {
-        "cost": 53276.37,
-        "retail": 62700
+        "cost": 50257.15,
+        "retail": 59450
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 2,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 411.44,
-          "soldRevenue": 602.51
+          "in": 10,
+          "out": 7,
+          "inCost": 2561,
+          "inRetail": 3610,
+          "soldCost": 1999.72,
+          "soldRevenue": 2320
         }
       }
     },
@@ -4545,19 +4587,19 @@
       "subject": "Pokemon",
       "tier": "$50-150",
       "cond": "Graded",
-      "onhand": 239,
+      "onhand": 231,
       "val": {
-        "cost": 18841.23,
-        "retail": 22330
+        "cost": 18287.52,
+        "retail": 21685
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 3,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 240,
-          "soldRevenue": 300
+          "in": 17,
+          "out": 18,
+          "inCost": 1010,
+          "inRetail": 1385,
+          "soldCost": 1198.25,
+          "soldRevenue": 1595
         }
       }
     },
@@ -4566,19 +4608,19 @@
       "subject": "Pokemon",
       "tier": "$500-1K",
       "cond": "Graded",
-      "onhand": 119,
+      "onhand": 117,
       "val": {
-        "cost": 64575.57,
-        "retail": 75375
+        "cost": 63549.57,
+        "retail": 74025
       },
       "p": {
         "daily": {
-          "in": 0,
-          "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 2,
+          "out": 1,
+          "inCost": 777.18,
+          "inRetail": 1300,
+          "soldCost": 676,
+          "soldRevenue": 850
         }
       }
     },
@@ -4587,19 +4629,19 @@
       "subject": "Pokemon",
       "tier": "<$25",
       "cond": "Raw",
-      "onhand": 3532,
+      "onhand": 3431,
       "val": {
-        "cost": 32658.41,
-        "retail": 46229.8
+        "cost": 31644.57,
+        "retail": 44797.8
       },
       "p": {
         "daily": {
-          "in": 89,
-          "out": 96,
-          "inCost": 933.5,
-          "inRetail": 1330,
-          "soldCost": 856.16,
-          "soldRevenue": 1292
+          "in": 142,
+          "out": 61,
+          "inCost": 1229.95,
+          "inRetail": 1972,
+          "soldCost": 623.13,
+          "soldRevenue": 875
         }
       }
     },
@@ -4608,19 +4650,19 @@
       "subject": "Pokemon",
       "tier": "$150-250",
       "cond": "Raw",
-      "onhand": 362,
+      "onhand": 354,
       "val": {
-        "cost": 52859.17,
-        "retail": 66895
+        "cost": 51783.17,
+        "retail": 65470
       },
       "p": {
         "daily": {
-          "in": 8,
-          "out": 1,
-          "inCost": 1145,
-          "inRetail": 1555,
-          "soldCost": 120,
-          "soldRevenue": 150
+          "in": 7,
+          "out": 5,
+          "inCost": 825,
+          "inRetail": 1215,
+          "soldCost": 723.5,
+          "soldRevenue": 840
         }
       }
     },
@@ -4636,12 +4678,12 @@
       },
       "p": {
         "daily": {
-          "in": 1,
-          "out": 2,
-          "inCost": 700,
-          "inRetail": 1000,
-          "soldCost": 1680,
-          "soldRevenue": 2400
+          "in": 0,
+          "out": 0,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -4650,19 +4692,19 @@
       "subject": "Pokemon",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 1815,
+      "onhand": 1753,
       "val": {
-        "cost": 45383.76,
-        "retail": 60651.1
+        "cost": 43912.27,
+        "retail": 58613.1
       },
       "p": {
         "daily": {
-          "in": 54,
-          "out": 33,
-          "inCost": 1258.8,
-          "inRetail": 1799,
-          "soldCost": 779.19,
-          "soldRevenue": 1123
+          "in": 59,
+          "out": 45,
+          "inCost": 1358.96,
+          "inRetail": 1933,
+          "soldCost": 1041.15,
+          "soldRevenue": 1448
         }
       }
     },
@@ -4671,19 +4713,19 @@
       "subject": "Pokemon",
       "tier": "$250-500",
       "cond": "Raw",
-      "onhand": 233,
+      "onhand": 230,
       "val": {
-        "cost": 60004.83,
-        "retail": 78550
+        "cost": 59359.5,
+        "retail": 77625
       },
       "p": {
         "daily": {
-          "in": 6,
-          "out": 0,
-          "inCost": 1678.6,
-          "inRetail": 2150,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 8,
+          "out": 2,
+          "inCost": 1901.4,
+          "inRetail": 2730,
+          "soldCost": 579,
+          "soldRevenue": 785
         }
       }
     },
@@ -4692,19 +4734,19 @@
       "subject": "Pokemon",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 1584,
+      "onhand": 1537,
       "val": {
-        "cost": 99504.36,
-        "retail": 128283
+        "cost": 96747.96,
+        "retail": 124618
       },
       "p": {
         "daily": {
-          "in": 37,
-          "out": 19,
-          "inCost": 1916.4,
-          "inRetail": 2950,
-          "soldCost": 1033.5,
-          "soldRevenue": 1340
+          "in": 43,
+          "out": 38,
+          "inCost": 2434.1,
+          "inRetail": 3530,
+          "soldCost": 2423,
+          "soldRevenue": 3270
         }
       }
     },
@@ -4713,19 +4755,19 @@
       "subject": "Pokemon",
       "tier": "$500-1K",
       "cond": "Raw",
-      "onhand": 75,
+      "onhand": 74,
       "val": {
-        "cost": 38684.71,
-        "retail": 49025
+        "cost": 38481.71,
+        "retail": 48225
       },
       "p": {
         "daily": {
           "in": 0,
-          "out": 0,
+          "out": 3,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "soldCost": 1239,
+          "soldRevenue": 2070
         }
       }
     },
@@ -4742,32 +4784,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 1,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 25,
-          "soldRevenue": 15
-        }
-      }
-    },
-    {
-      "category": "TCG",
-      "subject": "Pop-Culture",
-      "tier": "$25-50",
-      "cond": "Graded",
-      "onhand": 2,
-      "val": {
-        "cost": 50,
-        "retail": 50
-      },
-      "p": {
-        "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 25,
-          "soldRevenue": 25
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -4825,10 +4846,10 @@
       },
       "p": {
         "daily": {
-          "in": 0,
+          "in": 2,
           "out": 0,
-          "inCost": 0,
-          "inRetail": 0,
+          "inCost": 35,
+          "inRetail": 55,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -4909,12 +4930,12 @@
       },
       "p": {
         "daily": {
-          "in": 5,
-          "out": 0,
-          "inCost": 43.8,
-          "inRetail": 75,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 2,
+          "out": 4,
+          "inCost": 21,
+          "inRetail": 28,
+          "soldCost": 11.2,
+          "soldRevenue": 16
         }
       }
     },
@@ -4951,12 +4972,12 @@
       },
       "p": {
         "daily": {
-          "in": 2,
-          "out": 0,
-          "inCost": 39,
-          "inRetail": 65,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "in": 4,
+          "out": 1,
+          "inCost": 100,
+          "inRetail": 135,
+          "soldCost": 18,
+          "soldRevenue": 30
         }
       }
     },
@@ -4972,10 +4993,10 @@
       },
       "p": {
         "daily": {
-          "in": 1,
+          "in": 0,
           "out": 0,
-          "inCost": 150,
-          "inRetail": 250,
+          "inCost": 0,
+          "inRetail": 0,
           "soldCost": 0,
           "soldRevenue": 0
         }
@@ -4986,19 +5007,19 @@
       "subject": "Riftbound",
       "tier": "$50-150",
       "cond": "Raw",
-      "onhand": 99,
+      "onhand": 98,
       "val": {
-        "cost": 5921.69,
-        "retail": 7715
+        "cost": 5873.69,
+        "retail": 7635
       },
       "p": {
         "daily": {
           "in": 2,
-          "out": 0,
-          "inCost": 81,
-          "inRetail": 135,
-          "soldCost": 0,
-          "soldRevenue": 0
+          "out": 2,
+          "inCost": 98,
+          "inRetail": 130,
+          "soldCost": 135.5,
+          "soldRevenue": 205
         }
       }
     },
@@ -5026,33 +5047,12 @@
     {
       "category": "TCG",
       "subject": "Star Wars Topps",
-      "tier": "$250-500",
+      "tier": "$150-250",
       "cond": "Graded",
-      "onhand": 0,
+      "onhand": 1,
       "val": {
-        "cost": 0,
-        "retail": 0
-      },
-      "p": {
-        "daily": {
-          "in": 0,
-          "out": 1,
-          "inCost": 0,
-          "inRetail": 0,
-          "soldCost": 240,
-          "soldRevenue": 300
-        }
-      }
-    },
-    {
-      "category": "TCG",
-      "subject": "Star Wars Topps",
-      "tier": "<$25",
-      "cond": "Raw",
-      "onhand": 49,
-      "val": {
-        "cost": 374.9,
-        "retail": 688
+        "cost": 150,
+        "retail": 175
       },
       "p": {
         "daily": {
@@ -5062,6 +5062,69 @@
           "inRetail": 0,
           "soldCost": 0,
           "soldRevenue": 0
+        }
+      }
+    },
+    {
+      "category": "TCG",
+      "subject": "Star Wars Topps",
+      "tier": "$250-500",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 220,
+        "retail": 280
+      },
+      "p": {
+        "daily": {
+          "in": 0,
+          "out": 0,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
+        }
+      }
+    },
+    {
+      "category": "TCG",
+      "subject": "Star Wars Topps",
+      "tier": "$50-150",
+      "cond": "Graded",
+      "onhand": 1,
+      "val": {
+        "cost": 100,
+        "retail": 120
+      },
+      "p": {
+        "daily": {
+          "in": 0,
+          "out": 0,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 0,
+          "soldRevenue": 0
+        }
+      }
+    },
+    {
+      "category": "TCG",
+      "subject": "Star Wars Topps",
+      "tier": "<$25",
+      "cond": "Raw",
+      "onhand": 48,
+      "val": {
+        "cost": 373.9,
+        "retail": 668
+      },
+      "p": {
+        "daily": {
+          "in": 0,
+          "out": 1,
+          "inCost": 0,
+          "inRetail": 0,
+          "soldCost": 14,
+          "soldRevenue": 20
         }
       }
     },
@@ -5112,10 +5175,10 @@
       "subject": "Star Wars Topps",
       "tier": "$25-50",
       "cond": "Raw",
-      "onhand": 27,
+      "onhand": 26,
       "val": {
-        "cost": 534,
-        "retail": 850
+        "cost": 506,
+        "retail": 810
       },
       "p": {
         "daily": {
@@ -5204,11 +5267,11 @@
       "p": {
         "daily": {
           "in": 0,
-          "out": 6,
+          "out": 0,
           "inCost": 0,
           "inRetail": 0,
-          "soldCost": 44,
-          "soldRevenue": 24
+          "soldCost": 0,
+          "soldRevenue": 0
         }
       }
     },
@@ -22980,6 +23043,56 @@
           "soldRevenue": 8966.51
         }
       }
+    },
+    {
+      "date": "2026-12-04",
+      "onhandKnown": true,
+      "totals": {
+        "onhand": 26824,
+        "cost": 2744254.59,
+        "retail": 3264992.1,
+        "in": 719,
+        "inCost": 55199.08,
+        "inRetail": 86330,
+        "out": 1375,
+        "soldCost": 44923.83,
+        "soldRevenue": 55638
+      },
+      "byCategory": {
+        "Other": {
+          "onhand": 354,
+          "cost": 61886.03,
+          "retail": 77663,
+          "in": 20,
+          "inCost": 4988,
+          "inRetail": 6595,
+          "out": 719,
+          "soldCost": 2341.49,
+          "soldRevenue": 3175
+        },
+        "Sports": {
+          "onhand": 12252,
+          "cost": 1741623.98,
+          "retail": 2007548,
+          "in": 366,
+          "inCost": 36086.49,
+          "inRetail": 59405,
+          "out": 354,
+          "soldCost": 27542.28,
+          "soldRevenue": 32665
+        },
+        "TCG": {
+          "onhand": 14218,
+          "cost": 940744.58,
+          "retail": 1179781.1,
+          "in": 333,
+          "inCost": 14124.59,
+          "inRetail": 20330,
+          "out": 302,
+          "soldCost": 15040.06,
+          "soldRevenue": 19798
+        }
+      }
     }
   ],
   "snapshots": [
@@ -23135,7 +23248,8 @@
     "2026-11-29",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "anomalies": []
 }
