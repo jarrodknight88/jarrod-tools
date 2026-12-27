@@ -1,60 +1,65 @@
 {
- "date": "2026-12-26",
- "generatedAt": "2026-12-26T17:48:52.275Z",
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T18:12:06.250Z",
  "quarter": "Q4 2026",
  "quarterStart": "2026-10-01",
  "scope": "Online Store + CardsHQ Headless API (locked ecom definition)",
  "isSample": false,
  "products": [],
  "tier4": {
-  "revenue": 3644421.33,
-  "unitsSold": 27245,
-  "orders": 9011
+  "revenue": 3615332.46,
+  "unitsSold": 27285,
+  "orders": 9062
  },
  "attribution": {
-  "onlineOrders": 9011,
-  "ordersWithUtm": 5666,
+  "onlineOrders": 9062,
+  "ordersWithUtm": 5704,
   "utmCoverage": 62.9,
   "channels": [
    {
     "label": "Direct / unknown",
-    "orders": 2832,
-    "revenue": 1196225.02
+    "orders": 2835,
+    "revenue": 1161330.85
    },
    {
     "label": "google",
-    "orders": 1087,
-    "revenue": 771222.66
+    "orders": 1096,
+    "revenue": 765097.36
    },
    {
     "label": "google / Google Shopping",
-    "orders": 619,
-    "revenue": 235409.65
+    "orders": 618,
+    "revenue": 234007.43
    },
    {
     "label": "google / 24123778505",
-    "orders": 528,
-    "revenue": 171147.53
+    "orders": 532,
+    "revenue": 176998.79
    },
    {
     "label": "fb / National New Inventory Campaign",
-    "orders": 214,
-    "revenue": 103023.18
+    "orders": 216,
+    "revenue": 102806.1
    },
    {
     "label": "Google (referrer only)",
-    "orders": 267,
-    "revenue": 80497.49
+    "orders": 275,
+    "revenue": 84831.18
    },
    {
     "label": "linktree / shop",
-    "orders": 52,
-    "revenue": 60913.65
+    "orders": 54,
+    "revenue": 62257.55
+   },
+   {
+    "label": "shop_app",
+    "orders": 123,
+    "revenue": 54150.02
    },
    {
     "label": "google / 22593909256",
-    "orders": 264,
-    "revenue": 55324.5
+    "orders": 262,
+    "revenue": 53961.39
    },
    {
     "label": "CardsHQ / 146b96616f-EMAIL_CAMPAIGN_2026_10_19_08_51",
@@ -62,19 +67,14 @@
     "revenue": 45213.79
    },
    {
-    "label": "shop_app",
-    "orders": 107,
-    "revenue": 44466.46
-   },
-   {
     "label": "chatgpt.com",
-    "orders": 121,
-    "revenue": 33700.29
+    "orders": 123,
+    "revenue": 35750.91
    },
    {
     "label": "CardsHQ / 646c4afcf2-EMAIL_CAMPAIGN_2026_10_30_05_13",
-    "orders": 66,
-    "revenue": 31751.35
+    "orders": 67,
+    "revenue": 31813.3
    }
   ]
  }
