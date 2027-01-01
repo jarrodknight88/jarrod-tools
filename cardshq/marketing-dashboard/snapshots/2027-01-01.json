@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T20:13:50.107Z",
+ "quarter": "Q1 2027",
+ "quarterStart": "2027-01-01",
+ "scope": "Online Store + CardsHQ Headless API (locked ecom definition)",
+ "isSample": false,
+ "products": [],
+ "tier4": {
+  "revenue": 55293.38,
+  "unitsSold": 297,
+  "orders": 82
+ },
+ "attribution": {
+  "onlineOrders": 82,
+  "ordersWithUtm": 55,
+  "utmCoverage": 67.1,
+  "channels": [
+   {
+    "label": "google",
+    "orders": 18,
+    "revenue": 22092.81
+   },
+   {
+    "label": "Direct / unknown",
+    "orders": 22,
+    "revenue": 10103.71
+   },
+   {
+    "label": "checkmate / checkmate",
+    "orders": 1,
+    "revenue": 8710
+   },
+   {
+    "label": "Google (referrer only)",
+    "orders": 4,
+    "revenue": 3245.51
+   },
+   {
+    "label": "shop_app",
+    "orders": 7,
+    "revenue": 2850.75
+   },
+   {
+    "label": "CardsHQ / 22fdee9287-EMAIL_CAMPAIGN_2026_12_11_06_12",
+    "orders": 2,
+    "revenue": 1620.38
+   },
+   {
+    "label": "google / 22593909256",
+    "orders": 3,
+    "revenue": 1585.52
+   },
+   {
+    "label": "shop-website",
+    "orders": 2,
+    "revenue": 1478.04
+   },
+   {
+    "label": "CardsHQ / c2d6cc26fa-EMAIL_CAMPAIGN_2026_12_22_06_43_COPY_06",
+    "orders": 1,
+    "revenue": 1242.82
+   },
+   {
+    "label": "google / Google Shopping",
+    "orders": 3,
+    "revenue": 1093.89
+   },
+   {
+    "label": "fb / Baseball Cards 4/20/26",
+    "orders": 3,
+    "revenue": 799.58
+   },
+   {
+    "label": "ig / Mega Evolutions Perfect Order",
+    "orders": 1,
+    "revenue": 784.39
+   }
+  ]
+ }
+}

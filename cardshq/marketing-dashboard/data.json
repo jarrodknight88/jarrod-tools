@@ -1,80 +1,80 @@
 {
- "date": "2026-12-31",
- "generatedAt": "2026-12-31T20:04:47.249Z",
- "quarter": "Q4 2026",
- "quarterStart": "2026-10-01",
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T20:13:50.107Z",
+ "quarter": "Q1 2027",
+ "quarterStart": "2027-01-01",
  "scope": "Online Store + CardsHQ Headless API (locked ecom definition)",
  "isSample": false,
  "products": [],
  "tier4": {
-  "revenue": 3778970.82,
-  "unitsSold": 27942,
-  "orders": 9368
+  "revenue": 55293.38,
+  "unitsSold": 297,
+  "orders": 82
  },
  "attribution": {
-  "onlineOrders": 9368,
-  "ordersWithUtm": 5909,
-  "utmCoverage": 63.1,
+  "onlineOrders": 82,
+  "ordersWithUtm": 55,
+  "utmCoverage": 67.1,
   "channels": [
    {
-    "label": "Direct / unknown",
-    "orders": 2919,
-    "revenue": 1192855.31
-   },
-   {
     "label": "google",
-    "orders": 1131,
-    "revenue": 797261.96
+    "orders": 18,
+    "revenue": 22092.81
    },
    {
-    "label": "google / Google Shopping",
-    "orders": 640,
-    "revenue": 254060.7
+    "label": "Direct / unknown",
+    "orders": 22,
+    "revenue": 10103.71
    },
    {
-    "label": "google / 24123778505",
-    "orders": 550,
-    "revenue": 179641.11
-   },
-   {
-    "label": "fb / National New Inventory Campaign",
-    "orders": 226,
-    "revenue": 104423.22
+    "label": "checkmate / checkmate",
+    "orders": 1,
+    "revenue": 8710
    },
    {
     "label": "Google (referrer only)",
-    "orders": 289,
-    "revenue": 86577.54
+    "orders": 4,
+    "revenue": 3245.51
    },
    {
     "label": "shop_app",
-    "orders": 175,
-    "revenue": 68138.87
-   },
-   {
-    "label": "linktree / shop",
-    "orders": 54,
-    "revenue": 63433.87
-   },
-   {
-    "label": "google / 22593909256",
-    "orders": 272,
-    "revenue": 56404.8
-   },
-   {
-    "label": "CardsHQ / 146b96616f-EMAIL_CAMPAIGN_2026_10_19_08_51",
-    "orders": 13,
-    "revenue": 43111.26
-   },
-   {
-    "label": "chatgpt.com",
-    "orders": 126,
-    "revenue": 39920.57
+    "orders": 7,
+    "revenue": 2850.75
    },
    {
     "label": "CardsHQ / 22fdee9287-EMAIL_CAMPAIGN_2026_12_11_06_12",
-    "orders": 82,
-    "revenue": 34556.48
+    "orders": 2,
+    "revenue": 1620.38
+   },
+   {
+    "label": "google / 22593909256",
+    "orders": 3,
+    "revenue": 1585.52
+   },
+   {
+    "label": "shop-website",
+    "orders": 2,
+    "revenue": 1478.04
+   },
+   {
+    "label": "CardsHQ / c2d6cc26fa-EMAIL_CAMPAIGN_2026_12_22_06_43_COPY_06",
+    "orders": 1,
+    "revenue": 1242.82
+   },
+   {
+    "label": "google / Google Shopping",
+    "orders": 3,
+    "revenue": 1093.89
+   },
+   {
+    "label": "fb / Baseball Cards 4/20/26",
+    "orders": 3,
+    "revenue": 799.58
+   },
+   {
+    "label": "ig / Mega Evolutions Perfect Order",
+    "orders": 1,
+    "revenue": 784.39
    }
   ]
  }
